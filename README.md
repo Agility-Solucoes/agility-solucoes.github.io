@@ -3,6 +3,8 @@
 Página de links da Agility para a bio do Instagram: canais de atendimento, soluções e redes sociais em um só lugar.
 Site estático (HTML + CSS), sem dependências e sem build. Funciona direto no GitHub Pages.
 
+**No ar em: https://agility-solucoes.github.io/**
+
 ## Estrutura
 
 ```
