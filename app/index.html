@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixe o app Agility GO</title>
+<meta name="description" content="Baixe o Agility GO na App Store ou no Google Play.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1e2029">
+<script>
+  // Leva cada aparelho para a loja certa. Em computador, mostra os dois botões.
+  (function () {
+    var IOS = "https://apps.apple.com/br/app/agility-go/id6740335040";
+    var ANDROID = "https://play.google.com/store/apps/details?id=br.com.agility.agilitygo";
+    var ua = navigator.userAgent || "";
+    // iPad recente se apresenta como Mac, mas tem tela de toque
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    if (/Android/i.test(ua)) location.replace(ANDROID);
+    else if (ios) location.replace(IOS);
+  })();
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 24px; background: #1e2029; color: #fff; font-family: "Exo 2", system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+  main { width: 100%; max-width: 360px; }
+  svg { width: 88px; height: 88px; }
+  h1 { font-size: 28px; margin: 24px 0 8px; }
+  p { color: #c9cbd4; line-height: 1.45; margin-bottom: 28px; }
+  a { display: block; padding: 17px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; color: #1c1f26; background: #fff; }
+  a + a { margin-top: 12px; }
+  a:focus-visible { outline: 3px solid #9a91ff; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#7063f0"/><g transform="translate(17 10) scale(.28)" fill="#fff"><path d="M38.56,83.35c2.13-2.13,2.13-5.58,0-7.72l-17.35-17.35L0,79.49l21.21,21.21L38.56,83.35Z"/><path d="M115.97,72.99l-19.99-19.99-26.5-26.5L42.98,0l-26.49,26.5,26.49,26.5,19.99,19.99c3.6,3.59,3.6,9.42,0,13.01l-19.99,19.99-26.49,26.5,26.49,26.5,26.5-26.5,26.5-26.5,19.99-19.99C119.56,82.41,119.56,76.58,115.97,72.99Z"/></g></svg>
+  <h1>Baixe o Agility GO</h1>
+  <p>Escolha a loja do seu celular.</p>
+  <a href="https://play.google.com/store/apps/details?id=br.com.agility.agilitygo">Google Play (Android)</a>
+  <a href="https://apps.apple.com/br/app/agility-go/id6740335040">App Store (iPhone)</a>
+</main>
+</body>
+</html>
