@@ -15,13 +15,20 @@
     var ua = navigator.userAgent || "";
     // iPad recente se apresenta como Mac, mas tem tela de toque
     var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
-    if (/Android/i.test(ua)) location.replace(ANDROID);
-    else if (ios) location.replace(IOS);
+    var loja = /Android/i.test(ua) ? ANDROID : ios ? IOS : "";
+    if (!loja) return;
+    // No celular nada aparece: vai direto para a loja. Os botões só surgem se ela não abrir.
+    var raiz = document.documentElement;
+    raiz.className = "indo";
+    setTimeout(function () { raiz.className = ""; }, 4000);
+    location.replace(loja);
   })();
 </script>
 <style>
   * { box-sizing: border-box; margin: 0; }
   body { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 24px; background: #1e2029; color: #fff; font-family: "Exo 2", system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+  .indo, .indo body { background: #fff; }
+  .indo main { visibility: hidden; }
   main { width: 100%; max-width: 360px; }
   svg { width: 88px; height: 88px; }
   h1 { font-size: 28px; margin: 24px 0 8px; }
